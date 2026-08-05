@@ -1,0 +1,26 @@
+{
+  "name": "diagnostico-tlp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "apps.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/palaciosale2231/Diagnostico-tlp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/palaciosale2231/Diagnostico-tlp/issues"
+  },
+  "homepage": "https://github.com/palaciosale2231/Diagnostico-tlp#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.23.2",
+    "sequelize": "^6.37.8"
+  }
+}
